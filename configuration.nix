@@ -317,7 +317,6 @@
     gamescope
     wget
     bibata-cursors
-    tradingview
     google-chrome
     ffmpeg-full
     fx
