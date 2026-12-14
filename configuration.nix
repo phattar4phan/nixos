@@ -333,18 +333,15 @@
     usbutils
     usbmuxd
     claude-code
-    cloudflared
     fd
     fzf
     fish
     lua
     go
-    ruby
     ghostscript
     texliveFull
     crossmacro
     crossmacro-daemon
-    lmstudio
     bind
     dig
     nvitop
