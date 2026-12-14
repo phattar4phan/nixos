@@ -274,7 +274,6 @@
 
   # System packages
   environment.systemPackages = with pkgs; [
-    cudaPackages.cudatoolkit
     vscode
     kitty
     gcc
@@ -282,7 +281,6 @@
     gdb
     ninja
     python313
-    python313Packages.pip
     git
     hyprpaper
     polkit_gnome
@@ -314,11 +312,9 @@
     webkitgtk_4_1
     gtk3
     gsettings-desktop-schemas
-    gamescope
     wget
     bibata-cursors
     google-chrome
-    ffmpeg-full
     fx
     jq
     uv
@@ -339,7 +335,6 @@
     lua
     go
     ghostscript
-    texliveFull
     crossmacro
     crossmacro-daemon
     bind
