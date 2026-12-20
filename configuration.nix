@@ -341,7 +341,6 @@
     dig
     nvitop
     nvtopPackages.full
-    codex
   ];
   
   services.crossmacro = {
