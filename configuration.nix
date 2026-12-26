@@ -237,18 +237,10 @@
     vlc = "setsid vlc >/dev/null 2>&1 &";
     loupe = "setsid loupe >/dev/null 2>&1 &";
     blender = "setsid blender >/dev/null 2>&1 &";
-    deact = "deactivate"; #only for deactivate from python virtualenv
     libreoffice = "setsid libreoffice >/dev/null 2>&1 &";
-    cm = "setsid crossmacro >/dev/null 2>&1 &";
-    gimp = "setsid gimp >/dev/null 2>&1 &";
     steam = "setsid steam >/dev/null 2>&1 &";
-    antigravity = "setsid antigravity >/dev/null 2>&1 &";
-    tradingview = "setsid tradingview >/dev/null 2>&1 &";
     chrome = "setsid google-chrome-stable >/dev/null 2>&1 &";
-    studio = "setsid android-studio >/dev/null 2>&1 &";
     rog = "setsid rog-control-center >/dev/null 2>&1 &";
-    mcpe = "setsid flatpak run io.mrarm.mcpelauncher >/dev/null 2>&1";
-    lmstudio = "setsid lm-studio >/dev/null 2>&1 &";
     crossmacro = "setsid crossmacro >/dev/null 2>&1 &";
   };
 
@@ -280,7 +272,7 @@
     cmake
     gdb
     ninja
-    python313
+    python314
     git
     hyprpaper
     polkit_gnome
@@ -304,7 +296,7 @@
     fastfetch
     grim
     slurp
-    libreoffice-fresh
+    libreoffice
     nodejs
     lsof
     rustup
@@ -328,7 +320,6 @@
     libimobiledevice
     usbutils
     usbmuxd
-    claude-code
     fd
     fzf
     fish
@@ -341,6 +332,7 @@
     dig
     nvitop
     nvtopPackages.full
+    blender
   ];
   
   services.crossmacro = {
@@ -426,5 +418,6 @@
   # hides old stuff from the boot menu but keeps them on disk for 7 days.
   boot.loader.systemd-boot.configurationLimit = 5;
 
+  # no need to change this
   system.stateVersion = "26.05";
 }
