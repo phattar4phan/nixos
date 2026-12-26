@@ -416,7 +416,7 @@
   ];
 
   # hides old stuff from the boot menu but keeps them on disk for 7 days.
-  boot.loader.systemd-boot.configurationLimit = 5;
+  boot.loader.systemd-boot.configurationLimit = 2;
 
   # no need to change this
   system.stateVersion = "26.05";
