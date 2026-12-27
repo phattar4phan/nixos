@@ -333,6 +333,7 @@
     nvitop
     nvtopPackages.full
     blender
+    gh
   ];
   
   services.crossmacro = {
